@@ -1,5 +1,5 @@
 {
-    "version": "3.2.8-1",
+    "version": "3.2.11-1",
     "description": "Ruby, a dynamic programming language with a focus on simplicity and productivity. (version 3.2)",
     "homepage": "https://rubyinstaller.org",
     "license": "BSD-3-Clause",
@@ -9,14 +9,14 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.2.8-1/rubyinstaller-3.2.8-1-x64.7z",
-            "hash": "e37172bc960a22b1fda9603bea617625b5a1af48d009844818e85eaa00684962",
-            "extract_dir": "rubyinstaller-3.2.8-1-x64"
+            "url": "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.2.11-1/rubyinstaller-3.2.11-1-x64.7z",
+            "hash": "20e56be307ae5576c024c97a7d8784c2033e676ea8c67477dda602b8e97fe69c",
+            "extract_dir": "rubyinstaller-3.2.11-1-x64"
         },
         "32bit": {
-            "url": "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.2.8-1/rubyinstaller-3.2.8-1-x86.7z",
-            "hash": "49d95c4770fc9e770f396ba5d57eaeb2ab63ae191df5c2dc1c4715bcfed60639",
-            "extract_dir": "rubyinstaller-3.2.8-1-x86"
+            "url": "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.2.11-1/rubyinstaller-3.2.11-1-x86.7z",
+            "hash": "db0f6fe16938497843959aa3267781462cafc0d1d3d9dc253179eba7ba10f836",
+            "extract_dir": "rubyinstaller-3.2.11-1-x86"
         }
     },
     "post_install": "gem install rake",
