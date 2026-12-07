@@ -1,8 +1,8 @@
 {
     "homepage": "https://www.fenrir-inc.com/jp/sleipnir/",
-    "version": "6.4.19",
+    "version": "-8",
     "license": "",
-    "url": "https://www.fenrir-inc.com/services/download.php?file=sleipnir6.exe",
+    "url": "https://www.fenrir-inc.com/jp/sleipnir/",
     "hash": "",
     "bin": "bin/Sleipnir.exe",
     "shortcuts": [
@@ -13,10 +13,10 @@
     ],
     "installer": {
         "args": [
-      "/verysilent",
-      "/nocancel",
-      "/norestart"
-    ]
+            "/verysilent",
+            "/nocancel",
+            "/norestart"
+        ]
     },
     "uninstaller": {
         "script": "& \"$env:ProgramFiles\\Fenrir Inc\\Sleipnir5\\unins000.exe\" /verysilent /nocancel /norestart"
@@ -27,6 +27,5 @@
     "autoupdate": {
         "url": "https://www.fenrir-inc.com/jp/sleipnir/",
         "hash": ""
-  }
-
+    }
 }
