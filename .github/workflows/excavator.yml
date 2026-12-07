@@ -1,0 +1,19 @@
+name: Excavator
+on:
+  schedule:
+    - cron: '20 */4 * * *' # 4時間ごとに自動チェック
+  workflow_dispatch:       # 手動実行ボタンを有効化
+permissions:
+  contents: write
+jobs:
+  excavate:
+    name: Excavate
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Excavate
+        uses: ScoopInstaller/GithubActions@main
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          SKIP_UPDATED: '1'
