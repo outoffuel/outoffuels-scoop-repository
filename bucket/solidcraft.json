@@ -6,13 +6,14 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.78.0/solidcraft-0.78.0-windows-x64-portable.zip",
-            "hash": "37472579d5b420fda8c3d3e1e2ad25f6217faca33926dc566b4d5430f6ccb1d1"
+            "hash": "37472579d5b420fda8c3d3e1e2ad25f6217faca33926dc566b4d5430f6ccb1d1",
+            "extract_dir": "solidcraft-0.78.0-windows-x64-portable"
         }
     },
-    "bin": "solidcraft-0.57.0-windows-x64-portable\\solidcraft.exe",
+    "bin": "solidcraft.exe",
     "shortcuts": [
         [
-            "solidcraft-0.57.0-windows-x64-portable\\solidcraft.exe",
+            "solidcraft.exe",
             "SolidCraft"
         ]
     ],
@@ -22,7 +23,8 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/tangency-labs/solidcraft/releases/download/v$version/solidcraft-$version-windows-x64-portable.zip"
+                "url": "https://github.com/tangency-labs/solidcraft/releases/download/v$version/solidcraft-$version-windows-x64-portable.zip",
+                "extract_dir": "solidcraft-$version-windows-x64-portable"
             }
         }
     }
